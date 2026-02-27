@@ -16,4 +16,4 @@ A voting platform built using Ethereum blockchain and smart contracts to ensure 
 - blockchain.pdf : Complete project report
 
 ## Note
-Source code is not included. This repository is for documentation and academic reference.
+This project was developed for academic purposes. It demonstrates the use of blockchain and smart contracts for secure and transparent voting.
